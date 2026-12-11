@@ -25,6 +25,7 @@ be released, so its numbers cannot be reproduced from this repository.
 | `checksums/` | sha256 of the public inputs and of the files built from them, with counts |
 | `docker/fmm/Dockerfile` | builds the FMM library (for the ST-M and FMM baselines); see `NOTICE` |
 | `reproduce/` | `Makefile` with one target per pipeline step, from download to tables (see below), and the scripts that rebuild every Porto table and the Porto numbers in the text, each checked against the paper (`reproduce/expected/`) |
+| `docs/protocol/` | the analysis protocol and its amendments (English translation, Porto part) |
 | `docs/methods.md` | code preset names (`T-SP`, `L1`, …) and the method names of the paper |
 | `tests/` | unit tests on synthetic data; no download needed |
 
