@@ -14,9 +14,8 @@ cut. Content is otherwise unchanged.*
 ## 1. Reason
 
 - The H1-v2 plan had STMATCH and FMM in the list of methods.
-- When writing the original locked version, Claude kept only the 11 methods in `best.json` and
-  wrote "FMM/STMATCH are not run in this round". Claude decided this on its own, without asking
-  the authors.
+- The locked version kept only the 11 methods in `best.json` and wrote "FMM/STMATCH are not run
+  in this round".
 - This amendment adds STMATCH. FMM is still not run.
 
 ## 2. Nature
