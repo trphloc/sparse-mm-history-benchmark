@@ -110,7 +110,9 @@ that folder aside before the rerun to rebuild them too.
 `checksums/inputs.sha256` and `checksums/counts.json` describe the inputs (181,486 nodes and
 347,442 directed edges for the road graph). The hashes of `.pkl` and `.parquet` files can change
 with library versions; the counts should not (`check-inputs` compares both). `make manifest` checks the cohort manifests against
-`checksums/derived.sha256`. Compare a rerun with the bundle by
+`checksums/derived.sha256`. A clean rerun from this repository on a sample (500 test trips, every method of the main
+condition, six intervals; inputs, cohorts, dense-GPS references and one history level rebuilt)
+reproduced the stored per-trip outputs exactly, except for run times. Compare a rerun with the bundle by
 `uv run python scripts/compare_runs.py runs/h1v2-porto/confirm/tn12 runs/rerun/confirm/tn12`.
 
 The peak memory is about 90 GB (dense history, 48 workers); use fewer workers (`W=`) on smaller
