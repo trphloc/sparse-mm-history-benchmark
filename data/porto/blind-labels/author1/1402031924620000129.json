@@ -1,0 +1,33 @@
+{
+ "status": "done",
+ "route": [
+  3373,
+  3375,
+  3377,
+  3379,
+  3381,
+  3383,
+  3385,
+  11537,
+  11539,
+  11541,
+  11543,
+  11531,
+  11532,
+  11533,
+  11534,
+  11578,
+  11579,
+  105993,
+  105991
+ ],
+ "initial_route": [],
+ "human_reviewed_full_route": true,
+ "label_origin": "human-traced from raw GPS points, no machine suggestion",
+ "uncertain_edges": [],
+ "tool_version": 4,
+ "trip_id": 1402031924620000129,
+ "mode": "blind",
+ "labeler": "author1",
+ "graph_sha256": "48d3409556473f46709ef1d5325aa0750781eb7055195d45596b2b0551505f1a"
+}

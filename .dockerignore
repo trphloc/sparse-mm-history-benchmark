@@ -1,0 +1,8 @@
+data/
+runs/
+.venv/
+.git/
+.hypothesis/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/

@@ -1,0 +1,174 @@
+item,key,value
+tab:overall n all,all|6|L1-T-SP|n,13432
+tab:overall HMM-Shortest F all,all|6|F|T-SP,.8582
+tab:overall n ge5,ge5|6|L1-T-SP|n,12126
+tab:overall HMM-Shortest F ge5,ge5|6|F|T-SP,.8744
+tab:overall L1 all est,all|6|L1-T-SP|est,+.0103
+tab:overall L1 all lo,all|6|L1-T-SP|lo,.0098
+tab:overall L1 all hi,all|6|L1-T-SP|hi,.0108
+tab:overall L1 ge5 est,ge5|6|L1-T-SP|est,+.0105
+tab:overall L1 ge5 lo,ge5|6|L1-T-SP|lo,.0101
+tab:overall L1 ge5 hi,ge5|6|L1-T-SP|hi,.0109
+tab:overall ST-M all est,all|6|ST-M-T-SP|est,+.0075
+tab:overall ST-M all lo,all|6|ST-M-T-SP|lo,.0068
+tab:overall ST-M all hi,all|6|ST-M-T-SP|hi,.0082
+tab:overall ST-M ge5 est,ge5|6|ST-M-T-SP|est,+.0067
+tab:overall ST-M ge5 lo,ge5|6|ST-M-T-SP|lo,.0062
+tab:overall ST-M ge5 hi,ge5|6|ST-M-T-SP|hi,.0073
+tab:overall FP-M all est,all|6|FP-M-T-SP|est,+.0042
+tab:overall FP-M all lo,all|6|FP-M-T-SP|lo,.0027
+tab:overall FP-M all hi,all|6|FP-M-T-SP|hi,.0057
+tab:overall FP-M ge5 est,ge5|6|FP-M-T-SP|est,+.0005
+tab:overall FP-M ge5 lo,ge5|6|FP-M-T-SP|lo,-.0008
+tab:overall FP-M ge5 hi,ge5|6|FP-M-T-SP|hi,.0018
+tab:overall EFM-OLD all est,all|6|EFM-OLD-T-SP|est,-.0287
+tab:overall EFM-OLD all lo,all|6|EFM-OLD-T-SP|lo,-.0299
+tab:overall EFM-OLD all hi,all|6|EFM-OLD-T-SP|hi,-.0275
+tab:overall EFM-OLD ge5 est,ge5|6|EFM-OLD-T-SP|est,-.0284
+tab:overall EFM-OLD ge5 lo,ge5|6|EFM-OLD-T-SP|lo,-.0294
+tab:overall EFM-OLD ge5 hi,ge5|6|EFM-OLD-T-SP|hi,-.0274
+tab:overall HTMM all est,all|6|HTMM-T-SP|est,-.0227
+tab:overall HTMM all lo,all|6|HTMM-T-SP|lo,-.0242
+tab:overall HTMM all hi,all|6|HTMM-T-SP|hi,-.0212
+tab:overall HTMM ge5 est,ge5|6|HTMM-T-SP|est,-.0295
+tab:overall HTMM ge5 lo,ge5|6|HTMM-T-SP|lo,-.0309
+tab:overall HTMM ge5 hi,ge5|6|HTMM-T-SP|hi,-.0281
+tab:ablation L2 all est,all|6|L2-T-SP|est,+.0066
+tab:ablation L2 all lo,all|6|L2-T-SP|lo,.0060
+tab:ablation L2 all hi,all|6|L2-T-SP|hi,.0073
+tab:ablation L2 ge5 est,ge5|6|L2-T-SP|est,+.0073
+tab:ablation L2 ge5 lo,ge5|6|L2-T-SP|lo,.0069
+tab:ablation L2 ge5 hi,ge5|6|L2-T-SP|hi,.0078
+tab:ablation L2tau all est,all|6|L2tau-T-SP|est,+.0054
+tab:ablation L2tau all lo,all|6|L2tau-T-SP|lo,.0049
+tab:ablation L2tau all hi,all|6|L2tau-T-SP|hi,.0058
+tab:ablation L2tau ge5 est,ge5|6|L2tau-T-SP|est,+.0056
+tab:ablation L2tau ge5 lo,ge5|6|L2tau-T-SP|lo,.0053
+tab:ablation L2tau ge5 hi,ge5|6|L2tau-T-SP|hi,.0059
+tab:ablation L3 all est,all|6|L3-T-SP|est,+.0072
+tab:ablation L3 all lo,all|6|L3-T-SP|lo,.0067
+tab:ablation L3 all hi,all|6|L3-T-SP|hi,.0078
+tab:ablation L3 ge5 est,ge5|6|L3-T-SP|est,+.0076
+tab:ablation L3 ge5 lo,ge5|6|L3-T-SP|lo,.0072
+tab:ablation L3 ge5 hi,ge5|6|L3-T-SP|hi,.0080
+tab:ablation Lalt all est,all|6|Lalt-T-SP|est,+.0073
+tab:ablation Lalt all lo,all|6|Lalt-T-SP|lo,.0067
+tab:ablation Lalt all hi,all|6|Lalt-T-SP|hi,.0078
+tab:ablation Lalt ge5 est,ge5|6|Lalt-T-SP|est,+.0076
+tab:ablation Lalt ge5 lo,ge5|6|Lalt-T-SP|lo,.0072
+tab:ablation Lalt ge5 hi,ge5|6|Lalt-T-SP|hi,.0080
+tab:ablation GREEDY-SP all est,all|6|GREEDY-SP-T-SP|est,-.0336
+tab:ablation GREEDY-SP all lo,all|6|GREEDY-SP-T-SP|lo,-.0348
+tab:ablation GREEDY-SP all hi,all|6|GREEDY-SP-T-SP|hi,-.0325
+tab:ablation GREEDY-SP ge5 est,ge5|6|GREEDY-SP-T-SP|est,-.0347
+tab:ablation GREEDY-SP ge5 lo,ge5|6|GREEDY-SP-T-SP|lo,-.0356
+tab:ablation GREEDY-SP ge5 hi,ge5|6|GREEDY-SP-T-SP|hi,-.0338
+tab:ablation L0 all est,all|6|L0-T-SP|est,-.0000
+tab:ablation L0 ge5 est,ge5|6|L0-T-SP|est,-.0000
+tab:ablation T-K all est,all|6|T-K-T-SP|est,-.0000
+tab:ablation T-K ge5 est,ge5|6|T-K-T-SP|est,-.0000
+tab:intervals T-SP all 30s,all|30|F|T-SP,.9694
+tab:intervals T-SP all 60s,all|60|F|T-SP,.9481
+tab:intervals T-SP all 120s,all|120|F|T-SP,.8954
+tab:intervals T-SP all 180s,all|180|F|T-SP,.8368
+tab:intervals T-SP all 240s,all|240|F|T-SP,.7802
+tab:intervals T-SP all 300s,all|300|F|T-SP,.7195
+tab:intervals L1 all 30s,all|30|F|L1,.9707
+tab:intervals L1 all 60s,all|60|F|L1,.9525
+tab:intervals L1 all 120s,all|120|F|L1,.9074
+tab:intervals L1 all 180s,all|180|F|L1,.8525
+tab:intervals L1 all 240s,all|240|F|L1,.7953
+tab:intervals L1 all 300s,all|300|F|L1,.7328
+tab:intervals ST-M all 30s,all|30|F|ST-M,.9739
+tab:intervals ST-M all 60s,all|60|F|ST-M,.9503
+tab:intervals ST-M all 120s,all|120|F|ST-M,.9000
+tab:intervals ST-M all 180s,all|180|F|ST-M,.8445
+tab:intervals ST-M all 240s,all|240|F|ST-M,.7917
+tab:intervals ST-M all 300s,all|300|F|ST-M,.7343
+tab:intervals FMM all 30s,all|30|F|FMM,.9727
+tab:intervals FMM all 60s,all|60|F|FMM,.9475
+tab:intervals FP-M all 30s,all|30|F|FP-M,.9168
+tab:intervals FP-M all 60s,all|60|F|FP-M,.9269
+tab:intervals FP-M all 120s,all|120|F|FP-M,.9026
+tab:intervals FP-M all 180s,all|180|F|FP-M,.8564
+tab:intervals FP-M all 240s,all|240|F|FP-M,.8127
+tab:intervals FP-M all 300s,all|300|F|FP-M,.7592
+tab:intervals EFM-OLD all 30s,all|30|F|EFM-OLD,.9306
+tab:intervals EFM-OLD all 60s,all|60|F|EFM-OLD,.9148
+tab:intervals EFM-OLD all 120s,all|120|F|EFM-OLD,.8681
+tab:intervals EFM-OLD all 180s,all|180|F|EFM-OLD,.8122
+tab:intervals EFM-OLD all 240s,all|240|F|EFM-OLD,.7562
+tab:intervals EFM-OLD all 300s,all|300|F|EFM-OLD,.6955
+tab:intervals HTMM all 30s,all|30|F|HTMM,.8991
+tab:intervals HTMM all 60s,all|60|F|HTMM,.9024
+tab:intervals HTMM all 120s,all|120|F|HTMM,.8745
+tab:intervals HTMM all 180s,all|180|F|HTMM,.8268
+tab:intervals HTMM all 240s,all|240|F|HTMM,.7810
+tab:intervals HTMM all 300s,all|300|F|HTMM,.7294
+tab:intervals T-SP ge5 30s,ge5|30|F|T-SP,.9740
+tab:intervals T-SP ge5 60s,ge5|60|F|T-SP,.9562
+tab:intervals T-SP ge5 120s,ge5|120|F|T-SP,.9120
+tab:intervals T-SP ge5 180s,ge5|180|F|T-SP,.8612
+tab:intervals T-SP ge5 240s,ge5|240|F|T-SP,.8026
+tab:intervals T-SP ge5 300s,ge5|300|F|T-SP,.7406
+tab:intervals L1 ge5 30s,ge5|30|F|L1,.9752
+tab:intervals L1 ge5 60s,ge5|60|F|L1,.9603
+tab:intervals L1 ge5 120s,ge5|120|F|L1,.9218
+tab:intervals L1 ge5 180s,ge5|180|F|L1,.8753
+tab:intervals L1 ge5 240s,ge5|240|F|L1,.8208
+tab:intervals L1 ge5 300s,ge5|300|F|L1,.7560
+tab:intervals ST-M ge5 30s,ge5|30|F|ST-M,.9773
+tab:intervals ST-M ge5 60s,ge5|60|F|ST-M,.9583
+tab:intervals ST-M ge5 120s,ge5|120|F|ST-M,.9159
+tab:intervals ST-M ge5 180s,ge5|180|F|ST-M,.8683
+tab:intervals ST-M ge5 240s,ge5|240|F|ST-M,.8128
+tab:intervals ST-M ge5 300s,ge5|300|F|ST-M,.7543
+tab:intervals FMM ge5 30s,ge5|30|F|FMM,.9768
+tab:intervals FMM ge5 60s,ge5|60|F|FMM,.9561
+tab:intervals FP-M ge5 30s,ge5|30|F|FP-M,.9048
+tab:intervals FP-M ge5 60s,ge5|60|F|FP-M,.9240
+tab:intervals FP-M ge5 120s,ge5|120|F|FP-M,.9089
+tab:intervals FP-M ge5 180s,ge5|180|F|FP-M,.8772
+tab:intervals FP-M ge5 240s,ge5|240|F|FP-M,.8394
+tab:intervals FP-M ge5 300s,ge5|300|F|FP-M,.7954
+tab:intervals EFM-OLD ge5 30s,ge5|30|F|EFM-OLD,.9311
+tab:intervals EFM-OLD ge5 60s,ge5|60|F|EFM-OLD,.9203
+tab:intervals EFM-OLD ge5 120s,ge5|120|F|EFM-OLD,.8818
+tab:intervals EFM-OLD ge5 180s,ge5|180|F|EFM-OLD,.8359
+tab:intervals EFM-OLD ge5 240s,ge5|240|F|EFM-OLD,.7835
+tab:intervals EFM-OLD ge5 300s,ge5|300|F|EFM-OLD,.7236
+tab:intervals HTMM ge5 30s,ge5|30|F|HTMM,.8842
+tab:intervals HTMM ge5 60s,ge5|60|F|HTMM,.8940
+tab:intervals HTMM ge5 120s,ge5|120|F|HTMM,.8790
+tab:intervals HTMM ge5 180s,ge5|180|F|HTMM,.8452
+tab:intervals HTMM ge5 240s,ge5|240|F|HTMM,.8052
+tab:intervals HTMM ge5 300s,ge5|300|F|HTMM,.7618
+text 5.1 HMM-Select - ST-M all,all|6|L1-ST-M|est,0.0028
+text 5.1 HMM-Select - ST-M all lo,all|6|L1-ST-M|lo,0.0019
+text 5.1 HMM-Select - ST-M all hi,all|6|L1-ST-M|hi,0.0036
+text 5.1 HMM-Select - FP-M all,all|6|L1-FP-M|est,0.0061
+text 5.1 HMM-Select - FP-M all lo,all|6|L1-FP-M|lo,0.0047
+text 5.1 HMM-Select - FP-M all hi,all|6|L1-FP-M|hi,0.0074
+text 5.1 HMM-Select - ST-M long,ge5|6|L1-ST-M|est,0.0037
+text 5.1 HMM-Select - FMM (FMM intervals) all,all|fmm|L1-FMM|est,+0.0015
+text 5.1 HMM-Select - FMM (FMM intervals) long,ge5|fmm|L1-FMM|est,+0.0013
+text 5.2 HMM-Select - T-SP 30 s all,all|30|L1-T-SP|est,+0.0012
+text 5.2 HMM-Select - T-SP 180 s all (largest),all|180|L1-T-SP|est,+0.0156
+text 5.2 HMM-Select - ST-M 30 s all est,all|30|L1-ST-M|est,-0.0032
+text 5.2 HMM-Select - ST-M 30 s all lo,all|30|L1-ST-M|lo,-0.0041
+text 5.2 HMM-Select - ST-M 30 s all hi,all|30|L1-ST-M|hi,-0.0025
+text 5.2 HMM-Select - FMM 30 s all,all|30|L1-FMM|est,-0.0020
+text 5.2 HMM-Select - FP-M 120 s all est,all|120|L1-FP-M|est,+0.0049
+text 5.2 HMM-Select - FP-M 120 s all lo,all|120|L1-FP-M|lo,0.0030
+text 5.2 HMM-Select - FP-M 120 s all hi,all|120|L1-FP-M|hi,0.0068
+text 5.2 HMM-Select - FP-M 180 s all est,all|180|L1-FP-M|est,-0.0040
+text 5.2 HMM-Select - FP-M 180 s all lo,all|180|L1-FP-M|lo,-0.0062
+text 5.2 HMM-Select - FP-M 180 s all hi,all|180|L1-FP-M|hi,-0.0017
+text 5.2 HMM-Select - FP-M 300 s all,all|300|L1-FP-M|est,-0.0265
+text 5.2 HMM-Select - FP-M 300 s long,ge5|300|L1-FP-M|est,-0.0395
+text 5.2 HTMM - T-SP 300 s all est,all|300|HTMM-T-SP|est,+0.0098
+text 5.2 HTMM - T-SP 300 s all lo,all|300|HTMM-T-SP|lo,0.0065
+text 5.2 HTMM - T-SP 300 s all hi,all|300|HTMM-T-SP|hi,0.0132
+text 5.2 HTMM - HMM-Select 300 s long est,ge5|300|HTMM-L1|est,0.0059
+text 5.2 HTMM - HMM-Select 300 s long lo,ge5|300|HTMM-L1|lo,0.0029
+text 5.2 HTMM - HMM-Select 300 s long hi,ge5|300|HTMM-L1|hi,0.0089

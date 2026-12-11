@@ -1,0 +1,45 @@
+[project]
+name = "hmm-hist"
+version = "0.1.0"
+authors = [
+    { name = "Phuoc-Loc Truong" },
+    { name = "Tuan-Thanh Ho" },
+    { name = "Huy T. Vo" },
+    { name = "Duy Hoang Tran" },
+]
+description = "Sparse GPS map matching: HMM with reconstructed history and baselines (Porto artifact)"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "networkx>=3.7",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "pyproj>=3.8.0",
+    "pyyaml>=6.0.3",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "tabulate>=0.10.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.15",
+    "pytest>=9.2.0",
+    "ruff>=0.17.4",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

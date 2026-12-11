@@ -1,0 +1,29 @@
+{
+ "status": "done",
+ "route": [
+  328468,
+  16087,
+  16088,
+  16089,
+  16090,
+  328526,
+  14918,
+  14914,
+  14915,
+  21517,
+  13408,
+  2682,
+  2680,
+  2678,
+  18531
+ ],
+ "initial_route": [],
+ "human_reviewed_full_route": true,
+ "label_origin": "human-traced from raw GPS points, no machine suggestion",
+ "uncertain_edges": [],
+ "tool_version": 4,
+ "trip_id": 1402683935620000099,
+ "mode": "blind",
+ "labeler": "author1",
+ "graph_sha256": "48d3409556473f46709ef1d5325aa0750781eb7055195d45596b2b0551505f1a"
+}

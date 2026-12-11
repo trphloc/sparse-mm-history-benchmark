@@ -1,0 +1,13 @@
+method,porto
+"HMM base (sigma, beta)","(3, 25) m"
+HMM-Select,"2 witnessed sequences, one frequency chain of depth 8"
+HMM-Fixed,"lambda0=16, witness"
+HMM-Fixed+tau,"lambda0=4, tau=2, witness"
+HMM-Support,"lambda0=8, alpha=1, witness"
+HMM-SupportExp,"lambda0=8, alpha=0.1, witness"
+FP-Matching,"sigma=5 m, beta_FP=0.25, k=6"
+EFM,"N_min=20, heading 60 deg"
+GREEDY-SP,"r_c=50 m, heading 90 deg"
+HTMM,"sigma=10 m, heading rate 1, w_time=0"
+ST-M,"k=8, r_c=100 m, sigma_GPS=20 m, v_max=40 m/s, reverse tol 0.1"
+FMM,"k=8, r_c=50 m, sigma_GPS=20 m, reverse tol 0.1"

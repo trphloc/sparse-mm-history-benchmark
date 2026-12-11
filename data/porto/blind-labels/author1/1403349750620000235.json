@@ -1,0 +1,18 @@
+{
+ "status": "done",
+ "route": [
+  12348,
+  12346,
+  12345,
+  12347
+ ],
+ "initial_route": [],
+ "human_reviewed_full_route": true,
+ "label_origin": "human-traced from raw GPS points, no machine suggestion",
+ "uncertain_edges": [],
+ "tool_version": 4,
+ "trip_id": 1403349750620000235,
+ "mode": "blind",
+ "labeler": "author1",
+ "graph_sha256": "48d3409556473f46709ef1d5325aa0750781eb7055195d45596b2b0551505f1a"
+}

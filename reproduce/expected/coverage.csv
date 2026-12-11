@@ -1,0 +1,11 @@
+key,value,decimals,source
+coverage.all.unresolvable,1568,0,tab:coverage Porto All U n
+coverage.all.u_pct,10.5,1,tab:coverage Porto All U %
+coverage.all.gap300_pct_r,0.0,1,tab:coverage Porto All gap > 300 s R
+coverage.all.gap300_pct_u,0.0,1,tab:coverage Porto All gap > 300 s U
+coverage.all.delta_u_star,-0.0882,4,tab:coverage Porto All Delta_U*
+coverage.long.unresolvable,2874,0,tab:coverage Porto Long U n
+coverage.long.u_pct,19.2,1,tab:coverage Porto Long U %
+coverage.long.gap300_pct_r,0.0,1,tab:coverage Porto Long gap > 300 s R
+coverage.long.gap300_pct_u,0.0,1,tab:coverage Porto Long gap > 300 s U
+coverage.long.delta_u_star,-0.0441,4,tab:coverage Porto Long Delta_U* (Threats text: -0.044)

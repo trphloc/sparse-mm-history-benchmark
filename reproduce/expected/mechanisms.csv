@@ -1,0 +1,18 @@
+key,value,decimals,source
+mech.l0.two_plus_connectors,59.8,1,Sect. 5.5: reference candidate pair has at least two distinct connectors (HMM-Candidates)
+mech.l0.non_shortest,0.05,2,Sect. 5.5: HMM-Candidates decodes a connector other than the shortest (HMM-Shortest: 0.00%)
+mech.l1.non_shortest,1.3,1,Sect. 5.5: HMM-Select decodes a non-shortest connector
+mech.tsp.admissible,85.9,1,Sect. 5.5: exact reference connector admissible under HMM-Shortest
+mech.l0.admissible,91.2,1,Sect. 5.5: admissible when historical proposals are added (HMM-Candidates)
+mech.tsp.decoded_is_reference,77.0,1,Sect. 5.5: decoded connector matches the reference (HMM-Shortest)
+mech.l0.decoded_is_reference,77.0,1,Sect. 5.5: decoded connector matches the reference (HMM-Candidates)
+mech.tsp.lost_scoring_30,7.2,1,Sect. 5.5: reference connector available but not decoded at 30 s (HMM-Shortest)
+mech.fp.lost_scoring_30,18.7,1,Sect. 5.5: same for FP-Matching (approximate)
+mech.htmm.lost_scoring_30,28.7,1,Sect. 5.5: same for HTMM (approximate)
+mech.htmm.longer20_30,24.3,1,Sect. 5.5: HTMM routes more than 20% longer than the reference at 30 s
+mech.tsp_l1.longer20_30.max,0.3,1,Sect. 5.5: at most 0.3% for HMM-Shortest and HMM-Select
+mech.htmm.precision_30,0.863,3,Sect. 5.5: HTMM precision at 30 s
+mech.tsp.precision_30,0.980,3,Sect. 5.5: HMM-Shortest precision at 30 s
+mech.missing_300.within_39.5_49.0,1,0,"Sect. 5.5: at 300 s the reference connector is missing in 39.5% to 49.0% of gaps for every method (1 = true)"
+mech.missing_300.max,49.0,1,upper end of that range (Porto HMM-Shortest)
+mech.unconnected_le_1.3pct,1,0,"Threats, Pipeline differences: at most 1.3% of reference gaps without admissible connector (1 = true)"

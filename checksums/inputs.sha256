@@ -1,0 +1,9 @@
+# sha256 of the public inputs (fetch_porto.sh) and of the files built from them.
+# .pkl / .parquet hashes can change with pickle / pyarrow versions: compare the
+# counts below as well.
+a33e2a5e145607ae2bad0db5d21b7548c88b7e0f9db1ce15839f24c4c61f8c76  data/porto/uci339.zip
+210dd0a20da66a8fc2de3440aecd84670921bc257591f8365a4475e31453c5ea  data/porto/train.csv.zip
+99d89f11dcaac9b9307102ff69cde179e44eb76b8493217b9e1efbb2fa856bb8  data/porto/portugal-140101.osm.pbf
+d671e6444f4deb7bc42d48413fd3dc17c95420532e05eb4b92679b1df3cdcaa1  data/porto/porto.osm
+48d3409556473f46709ef1d5325aa0750781eb7055195d45596b2b0551505f1a  data/porto/porto_drive.pkl
+f1a738891184f19492b1a1b37cb11ded97834e5f3f5bcdb724f3b17a76ccd5ae  data/porto/trips.parquet

@@ -1,0 +1,16 @@
+# sha256 of the source file in the original (private) pipeline, its path there  ->  the
+# published file. Published lists keep only the rows the paper uses (e.g. rank < 15000).
+4a19c7cf36a8b2df913d8e712c59685af1c60ec4dc422ed8e6a84777c4a27747  data/h1v2/porto-test-manifest-all.csv  ->  data/porto/cohort-all.csv
+2df8cb0f08f8db52b5119752a0b9006e0cd54eb5cc991a8fb239aef26757c899  data/h1v2/porto-test-manifest-ge5.csv  ->  data/porto/cohort-ge5.csv
+6c6e45e0f12b6596467ac59c38f0ad79a488e7d84824026f9f78f52aa862edd7  data/h1v2/porto-test-union-15k.csv  ->  data/porto/test-union-15k.csv
+fa43f5e88f0b6d5e91a43acad4cc338845671ef05c81fde1393743d0af7ee54c  data/h1v2/porto-h1-seen-test-trips.csv  ->  data/porto/excluded-seen.csv
+4af9364ff699b443643c08a378e2b9ed1708daf0897e269e5acc739e45d22436  data/dev-ids/porto-dev-A.csv  ->  data/porto/dev-A.csv
+c512c679a474cb22a4dcb3e76ca682db1fd7e08d42e93ad9096edf14bc54a72e  data/dev-ids/porto-dev-B.csv  ->  data/porto/dev-B.csv
+1b1e4626633745326f037e785ec8353cd8b703bc5495b2bee43398f7025cc0d4  data/h1v2/porto-e5-sample.csv  ->  data/porto/e2-sample.csv
+eba85f91bea4ac1177999d5359158ce6ab90afdcb9cf98183a2242d910a34131  data/h1v2/porto-e1-l1sub2000.csv  ->  data/porto/e1-sub2000.csv
+338c06c44b709c5fd1d3d165649c99adc20871bde454e8aed763e93f34619020  data/h1v2/porto-e5-l1sub500.csv  ->  data/porto/e2-sub500.csv
+6b0b593314f8bc32740677bb022112c45e9228761cef1445e231608322d7a50f  data/h1v2/porto-cost-sample.csv  ->  data/porto/cost-sample.csv
+826ae59acef31a4cb189cd2f8af50b681c534344ed09fee7529aaabad5f8a71e  data/h1v2/porto-order-sub1000.csv  ->  data/porto/order-sub1000.csv
+822c45cee0b3ddc07d77a6eb18f4603d380fa1842ac57c3eb50e15c9ac0c1f13  data/h1v2/porto-e2-sample.csv  ->  data/porto/blind-pool.csv
+39ed8ec8a3e915e012db8852250902a2dd92a062f2c5ddb0d5d6cde9dc84d017  data/h1v2/porto-e2-blind300.csv  ->  data/porto/blind300.csv
+d0c407ce2ca4de543868ea7534995924b4143b2f45a2a26188b296e4c6c0fd28  labels/e2-blind-porto/sample.json  ->  data/porto/blind-labels/sample.json

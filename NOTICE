@@ -1,0 +1,26 @@
+Sparse GPS map matching with reconstructed history: Porto artifact
+Copyright 2026 Phuoc-Loc Truong, Tuan-Thanh Ho, Huy T. Vo, Duy Hoang Tran
+
+This repository builds, but does not contain, the FMM library:
+
+  FMM (Fast Map Matching), Can Yang and Gyozo Gidofalvi,
+  https://github.com/cyang-kth/fmm, commit 19ef34e, licensed under the Apache License 2.0.
+
+docker/fmm/Dockerfile downloads FMM at that commit and modifies three source lines before
+building (Apache License 2.0, section 4(b)):
+
+  1. CMakeLists.txt: C++ standard 11 -> 14 (Boost 1.83 needs C++14).
+  2. src/network/network.cpp: the OGRSpatialReference pointer returned by GDAL 3.8 is declared
+     const (it is only read).
+  3. src/mm/fmm/ubodt.cpp: the file size used to estimate the number of UBODT rows is read into
+     a long instead of an int (a file over 2 GiB overflowed the int; speed only, lookups return
+     the same records).
+
+It also replaces the step of python/CMakeLists.txt that asks Python's distutils for the
+site-packages folder by a fixed folder, because distutils is not available in Python 3.12.
+
+Data:
+  Porto taxi trajectories: "Taxi Service Trajectory - Prediction Challenge, ECML PKDD 2015",
+  UCI Machine Learning Repository, DOI 10.24432/C55W25, licensed under CC BY 4.0.
+  Road network: (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0; Portugal
+  extract of 2014-01-01 by Geofabrik GmbH.

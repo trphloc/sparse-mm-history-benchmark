@@ -1,0 +1,21 @@
+# Data and results are downloaded or produced locally; never commit them.
+/data/*
+!/data/porto/
+/data/porto/*
+!/data/porto/*.csv
+!/data/porto/blind-labels/
+/runs/
+/README-bundle.md
+/BUNDLE-SHA256SUMS
+/reproduce/out/
+*.parquet
+*.pkl
+*.osm
+*.pbf
+*.zip
+__pycache__/
+*.pyc
+.venv/
+.hypothesis/
+.pytest_cache/
+.ruff_cache/

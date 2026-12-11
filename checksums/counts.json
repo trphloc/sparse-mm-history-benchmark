@@ -1,0 +1,41 @@
+{
+ "porto.osm": {
+  "ways": 32804,
+  "nodes": 216188,
+  "bbox_w_s_e_n": [
+   -8.8,
+   41.0,
+   -8.45,
+   41.35
+  ]
+ },
+ "porto_drive.pkl": {
+  "nodes": 181486,
+  "directed_edges": 347442,
+  "crs": "EPSG:32629"
+ },
+ "trips.parquet": {
+  "rows": 1710670,
+  "kept": 845032,
+  "duplicate_trip_id": 89,
+  "months": [
+   "2014-01-01",
+   "2014-07-01"
+  ],
+  "tz": "Europe/Lisbon"
+ },
+ "porto-test-manifest-all": {
+  "n": 147105,
+  "n_vehicle_day": 11774,
+  "flag_gap300": 3,
+  "flag_jump200": 3093,
+  "manifest_sha256": "4a19c7cf36a8b2df913d8e712c59685af1c60ec4dc422ed8e6a84777c4a27747"
+ },
+ "porto-test-manifest-ge5": {
+  "n": 32500,
+  "n_vehicle_day": 10450,
+  "flag_gap300": 3,
+  "flag_jump200": 842,
+  "manifest_sha256": "2df8cb0f08f8db52b5119752a0b9006e0cd54eb5cc991a8fb239aef26757c899"
+ }
+}

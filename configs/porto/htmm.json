@@ -1,0 +1,78 @@
+{
+  "T-SP": {
+    "name": "T-SP",
+    "radius": 50.0,
+    "max_cands": 6,
+    "route_factor": 2.0,
+    "route_extra": 300.0,
+    "hard_select": false,
+    "decoder": "viterbi",
+    "htmm_w_time": 0.5,
+    "htmm_lam": 1.0,
+    "htmm_time_sim": "paper",
+    "htmm_limit_hist": false,
+    "fp_beta": 1.0,
+    "fp_mu": 0.0,
+    "heading_tol": 30.0,
+    "min_support": 1,
+    "ext_gps_error": 50.0,
+    "ext_vmax": 30.0,
+    "ext_factor": 1.5,
+    "ext_reverse_tol": 0.0,
+    "conn": {
+      "k_shortest": 1,
+      "history_routes": 0,
+      "efm_chain": false,
+      "efm_max_depth": 8,
+      "backward_tol": 10.0
+    },
+    "score": {
+      "sigma": 3,
+      "beta": 25,
+      "lam_mode": "none",
+      "lam0": 1.0,
+      "alpha": 5.0,
+      "tau": 3,
+      "h_mode": "mean",
+      "eps": 0.001
+    }
+  },
+  "HTMM": {
+    "name": "HTMM",
+    "radius": 50.0,
+    "max_cands": 6,
+    "route_factor": 2.0,
+    "route_extra": 300.0,
+    "hard_select": false,
+    "decoder": "htmm",
+    "htmm_w_time": 0,
+    "htmm_lam": 1,
+    "htmm_time_sim": "paper",
+    "htmm_limit_hist": false,
+    "fp_beta": 1.0,
+    "fp_mu": 0.0,
+    "heading_tol": 30.0,
+    "min_support": 1,
+    "ext_gps_error": 50.0,
+    "ext_vmax": 30.0,
+    "ext_factor": 1.5,
+    "ext_reverse_tol": 0.0,
+    "conn": {
+      "k_shortest": 1,
+      "history_routes": 0,
+      "efm_chain": false,
+      "efm_max_depth": 8,
+      "backward_tol": 10.0
+    },
+    "score": {
+      "sigma": 10,
+      "beta": 25.0,
+      "lam_mode": "none",
+      "lam0": 1.0,
+      "alpha": 5.0,
+      "tau": 3,
+      "h_mode": "mean",
+      "eps": 0.001
+    }
+  }
+}

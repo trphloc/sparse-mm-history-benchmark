@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+type: software
+title: "Sparse GPS map matching with reconstructed history: Porto artifact"
+authors:
+  - given-names: Phuoc-Loc
+    family-names: Truong
+    affiliation: "VNUHCM - University of Science"
+  - given-names: Tuan-Thanh
+    family-names: Ho
+    affiliation: "VNUHCM - University of Science"
+  - given-names: Huy T.
+    family-names: Vo
+    affiliation: "City College of New York, City University of New York"
+  - given-names: Duy Hoang
+    family-names: Tran
+    affiliation: "VNUHCM - University of Science"
+repository-code: "https://github.com/trphloc/sparse-mm-history-benchmark"
+license: Apache-2.0
+keywords:
+  - map matching
+  - sparse GPS
+  - hidden Markov model
+  - historical trajectories
+  - benchmark
+  - Porto taxi data
+preferred-citation:
+  type: generic
+  title: "How Sampling Interval and History Reconstruction Change the Ranking of Sparse GPS Map Matching Methods"
+  authors:
+    - given-names: Phuoc-Loc
+      family-names: Truong
+    - given-names: Tuan-Thanh
+      family-names: Ho
+    - given-names: Huy T.
+      family-names: Vo
+    - given-names: Duy Hoang
+      family-names: Tran
+  notes: "Under review."

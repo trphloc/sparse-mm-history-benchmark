@@ -1,0 +1,93 @@
+key,value,decimals,source
+e1.tsp.thinned,0.8582,4,tab:e1 T-SP thinned
+e1.l1sub.tsp,0.8575,4,tab:e1 caption: T-SP F on the HMM-Select subsample
+e1.l1sub.l1.thinned,0.8679,4,Sect. 5.3: HMM-Select thinned on the subsample
+e1.full.l1.thinned,0.8685,4,Sect. 5.3: HMM-Select thinned on the full cohort
+e1.l1.thinned,0.8679,4,tab:e1
+e1.l1.dense,0.8971,4,tab:e1
+e1.l1.gain,0.0291,4,tab:e1
+e1.l1.gain_lo,0.0268,4,tab:e1
+e1.l1.gain_hi,0.0314,4,tab:e1
+e1.l1.gain_300,0.0588,4,tab:e1
+e1.l1.dense_tsp,0.0395,4,tab:e1
+e1.l1.dense_tsp_lo,0.0368,4,tab:e1
+e1.l1.dense_tsp_hi,0.0422,4,tab:e1
+e1.fp.thinned,0.8624,4,tab:e1
+e1.fp.dense,0.9098,4,tab:e1
+e1.fp.gain,0.0474,4,tab:e1
+e1.fp.gain_lo,0.0461,4,tab:e1
+e1.fp.gain_hi,0.0486,4,tab:e1
+e1.fp.gain_300,0.1033,4,tab:e1
+e1.fp.dense_tsp,0.0516,4,tab:e1
+e1.fp.dense_tsp_lo,0.0497,4,tab:e1
+e1.fp.dense_tsp_hi,0.0535,4,tab:e1
+e1.efm.thinned,0.8296,4,tab:e1
+e1.efm.dense,0.8466,4,tab:e1
+e1.efm.gain,0.0170,4,tab:e1
+e1.efm.gain_lo,0.0163,4,tab:e1
+e1.efm.gain_hi,0.0177,4,tab:e1
+e1.efm.gain_300,0.0312,4,tab:e1
+e1.htmm.thinned,0.8355,4,tab:e1
+e1.htmm.dense,0.8811,4,tab:e1
+e1.htmm.gain,0.0456,4,tab:e1
+e1.htmm.gain_lo,0.0443,4,tab:e1
+e1.htmm.gain_hi,0.0468,4,tab:e1
+e1.htmm.gain_300,0.0930,4,tab:e1
+e1.htmm.dense_tsp,0.0229,4,tab:e1
+e1.htmm.dense_tsp_lo,0.0210,4,tab:e1
+e1.htmm.dense_tsp_hi,0.0247,4,tab:e1
+e1.l1sub.fp.gain,0.046,3,Sect. 5.3: FP-Matching gain on the HMM-Select subsample
+e1.l1sub.htmm.gain,0.046,3,Sect. 5.3: HTMM gain on the HMM-Select subsample
+e1.l1sub.l1_tsp.thinned,0.010,3,Sect. 5.3: HMM-Select minus T-SP thinned
+e1.l1sub.l1_tsp.dense,0.040,3,Sect. 5.3: HMM-Select minus T-SP dense
+e1.l1d_fpd,-0.0147,4,Sect. 5.3: HMM-Select minus FP-Matching with dense history
+e1.l1d_fpd_lo,-0.0185,4,Sect. 5.3
+e1.l1d_fpd_hi,-0.0109,4,Sect. 5.3
+e1.crossover_dense_upper,120,0,Sect. 5.3: FP-Matching overtakes HMM-Select between 60 and 120 s (dense)
+e1.htmmd_lt_tsp_30,1,0,Sect. 5.3: HTMM (dense) still trails T-SP at 30 s (1 = true)
+e1.htmmd_lt_tsp_60,1,0,Sect. 5.3: HTMM (dense) still trails T-SP at 60 s (1 = true)
+e1.order300_is_fp_htmm_l1_stm_tsp,1,0,"Sect. 5.3: order at 300 s FP-Matching, HTMM, HMM-Select, ST-M, T-SP (1 = true)"
+e1.htmm_gt_l1_240,1,0,Sect. 5.3: HTMM exceeds HMM-Select at 240 s (1 = true)
+e2.n_trips,500,0,tab:e5 caption
+e2.tsp.uniform.60,0.9555,4,tab:e5
+e2.tsp.uniform.120,0.9137,4,tab:e5
+e2.tsp.uniform.180,0.8679,4,tab:e5
+e2.tsp.block1.60,-0.1604,4,tab:e5
+e2.tsp.block1.120,-0.1484,4,tab:e5
+e2.tsp.block1.180,-0.1344,4,tab:e5
+e2.stm.uniform.60,0.9603,4,tab:e5
+e2.stm.uniform.120,0.9185,4,tab:e5
+e2.stm.uniform.180,0.8741,4,tab:e5
+e2.stm.block1.60,-0.1568,4,tab:e5
+e2.stm.block1.120,-0.1468,4,tab:e5
+e2.stm.block1.180,-0.1343,4,tab:e5
+e2.l1.uniform.60,0.9657,4,tab:e5
+e2.l1.uniform.120,0.9413,4,tab:e5
+e2.l1.uniform.180,0.9145,4,tab:e5
+e2.l1.block1.60,-0.1412,4,tab:e5
+e2.l1.block1.120,-0.1410,4,tab:e5
+e2.l1.block1.180,-0.1424,4,tab:e5
+e2.fp.uniform.60,0.9394,4,tab:e5
+e2.fp.uniform.120,0.9395,4,tab:e5
+e2.fp.uniform.180,0.9275,4,tab:e5
+e2.fp.block1.60,-0.0609,4,tab:e5
+e2.fp.block1.120,-0.0558,4,tab:e5
+e2.fp.block1.180,-0.0536,4,tab:e5
+e2.htmm.uniform.60,0.9087,4,tab:e5
+e2.htmm.uniform.120,0.9094,4,tab:e5
+e2.htmm.uniform.180,0.8976,4,tab:e5
+e2.htmm.block1.60,-0.0673,4,tab:e5
+e2.htmm.block1.120,-0.0833,4,tab:e5
+e2.htmm.block1.180,-0.0642,4,tab:e5
+e2.l1_fp.60.uniform,0.0262,4,Sect. 5.4: HMM-Select minus FP-Matching at 60 s uniform
+e2.l1_fp.60.uniform_lo,0.0197,4,Sect. 5.4
+e2.l1_fp.60.uniform_hi,0.0331,4,Sect. 5.4
+e2.l1_fp.60.block1,-0.0540,4,Sect. 5.4: HMM-Select minus FP-Matching at 60 s one block
+e2.l1_fp.60.block1_lo,-0.0682,4,Sect. 5.4
+e2.l1_fp.60.block1_hi,-0.0401,4,Sect. 5.4
+e2.block1.max_gap_median.min,480,0,Sect. 5.4: median longest gap under one block (lower end)
+e2.uniform60.l1_first,1,0,Sect. 5.4: HMM-Select first under uniform masks at 60 s (1 = true)
+e2.uniform60.fp_htmm_last,1,0,Sect. 5.4: FP-Matching and HTMM last under uniform masks at 60 s (1 = true)
+e2.block1.fp_first_all,1,0,Sect. 5.4: FP-Matching first at every interval with one block (1 = true)
+e2.block1.htmm_over_l1_from60,1,0,Sect. 5.4: HTMM ahead of HMM-Select from 60 s with one block (1 = true)
+e2.l1_above_tsp_stm_all_masks,1,0,Sect. 5.4: HMM-Select above T-SP and ST-M under every mask (1 = true)
