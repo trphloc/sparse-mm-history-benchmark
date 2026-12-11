@@ -1,8 +1,6 @@
 # Amendment 07 to the protocol: scoring E1 (dense history) against the blind human labels
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Commit rule:** this file is committed and pushed on its own **before** any run of this
   amendment is run or scored. The exact commit time is recorded in git.

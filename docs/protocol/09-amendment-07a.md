@@ -1,8 +1,6 @@
 # Amendment 07a to the protocol: blind-label scoring of the remaining H1-v2 methods (main condition)
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Commit rule:** this file is committed and pushed on its own **before** any run of this part
   is run or scored. The exact commit time is recorded in git.

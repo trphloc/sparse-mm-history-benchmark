@@ -1,11 +1,6 @@
 # Protocol — H1-v2: re-testing H1 on unseen test trips (two versions, 15,000 trips)
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
-
-*The sha256 recorded as `prereg_sha256` in run manifests is that of the original document, not
-of this translation.*
+*Redacted translation; see [README](README.md).*
 
 - **Locking:** the protocol is locked before the test-month data are read by the pipeline and
   before any method is run on the trips below.

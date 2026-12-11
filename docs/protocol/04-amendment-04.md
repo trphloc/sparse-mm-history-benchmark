@@ -1,8 +1,6 @@
 # Amendment 04 — fixed dense-GPS history (E1), equal-density masks (E5), more analyses (E0b, E3, E4)
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Decision:** internal decision (the authors: run E1–E5 after the cost-measurement run; include
   them in the paper; use the old H1-v2 test with an amendment; the remaining defaults follow

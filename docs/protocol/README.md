@@ -6,8 +6,8 @@ order"). The files below are English translations of the original documents, whi
 of the paper.
 
 - Parts on the non-public Domain A, the dates of writing and internal references were removed.
-  Where a removed passage carried meaning, the text says `[Domain A part removed]`. Nothing else
-  was changed.
+  Where a removed passage carried meaning, the text says `[Domain A part removed]`. Rules,
+  numbers and hashes are unchanged; wording and layout were adapted.
 - The `prereg_sha256` field in the run manifests of the results bundle is the sha256 of the
   original protocol document, not of this translation, which therefore cannot be checked against
   it.

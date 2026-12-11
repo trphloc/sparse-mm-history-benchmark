@@ -1,8 +1,6 @@
 # Amendment 04a — subsample for HMM-Select (L1) with dense history in E1 and E5
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Decision:** internal decision (the authors: "OK, please fetch the dev information for me.
   Then do as you proposed").

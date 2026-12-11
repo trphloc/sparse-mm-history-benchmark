@@ -1,8 +1,6 @@
 # Amendment 06 to the protocol: re-scoring against blind human labels (E2 blind labels)
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Commit rule:** this file is committed on its own **before** any method, or the dense
   reference, is scored against the blind labels. The exact commit time is recorded in git.

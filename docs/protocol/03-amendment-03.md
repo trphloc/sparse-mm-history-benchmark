@@ -1,8 +1,6 @@
 # Amendment 03 — adding HTMM (re-implementation) to H1-v2
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Decision:** internal decision (the authors approved the order "cost measurement on 500 →
   HTMM → measure 2,000 cold → warm" and asked to "commit everything and push").

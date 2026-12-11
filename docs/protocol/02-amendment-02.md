@@ -1,8 +1,6 @@
 # Amendment 02 — adding FMM to H1-v2
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Decision:** internal decision (the authors: "please run the computation and also run FMM").
 - **Original locked version:** the protocol (sha256 `5347659c…`), kept unchanged. The run still

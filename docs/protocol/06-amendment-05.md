@@ -1,8 +1,6 @@
 # Amendment 05 — sensitivity of the ranking to an edge-order-aware metric
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Committed** before any test run of this amendment. **Decision:** internal decision.
 - **Supplements:** the original locked version of the protocol (sha256 `5347659c…`, kept

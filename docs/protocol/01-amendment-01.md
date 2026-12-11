@@ -1,8 +1,6 @@
 # Amendment 01 — adding STMATCH to H1-v2
 
-*English translation of the original document. Parts on the non-public Domain A,
-dates and internal references were removed; marked [Domain A part removed] where a passage was
-cut. Content is otherwise unchanged.*
+*Redacted translation; see [README](README.md).*
 
 - **Timing:** this file was committed before the STMATCH run read the test month.
 - **Original locked version:** the protocol, sha256 `5347659c…`. The original is kept unchanged,
