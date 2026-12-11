@@ -11,8 +11,6 @@ trajectories, FP-Matching, EFM, HTMM, ST-Matching and FMM on sparse taxi GPS, in
 This repository covers **Porto only**. The data of the other city (Domain A in the paper) cannot
 be released, so its numbers cannot be reproduced from this repository.
 
-<!-- TODO before release: release URL and sha256 of the results bundle. -->
-
 ## Contents
 
 | Path | What |
@@ -55,7 +53,8 @@ All commands run from the repository root. `make -f reproduce/Makefile help` lis
 ### Level A: tables from the per-trip outputs (minutes, a laptop)
 
 Download the results bundle `porto-results-v1.tar.gz` (about 214 MB, 252 MB extracted) from the
-GitHub release of this repository and extract it at the repository root. It adds `runs/h1v2-porto/` (one row per method,
+release [v1.0-sstd2027-submission](https://github.com/trphloc/sparse-mm-history-benchmark/releases/tag/v1.0-sstd2027-submission)
+(sha256 `877b938c94564e4d1b0bc4bcf76c29d2d3bd479a06cf129adce88e75a463b22c`) and extract it at the repository root. It adds `runs/h1v2-porto/` (one row per method,
 interval and trip, with recall, precision and F, plus the saved routes of the labeled trips) and
 `data/h1v2/` (the E2 masks). `BUNDLE-SHA256SUMS` lists every file.
 
